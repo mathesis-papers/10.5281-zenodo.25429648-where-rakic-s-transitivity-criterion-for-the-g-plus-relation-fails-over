@@ -1,0 +1,34 @@
+{
+  "generated_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "LICENSES/CC-BY-4.0.txt",
+    "README.md",
+    "formalization/nodes.json",
+    "manuscript/README.txt",
+    "manuscript/check.py",
+    "manuscript/increments.py",
+    "manuscript/note.tex",
+    "paper.json",
+    "paper.pdf",
+    "source.archive"
+  ],
+  "generator_version": "0.1.0",
+  "sha256": {
+    "CHANGELOG.md": "f7c835841f75249a9149fc442551c4b510c7b009f6b3713a7e408208dbcfe2e9",
+    "CITATION.cff": "3e5883fae2afdd5a23da4f39b25d1cf8e310003ff0b92e7cc8fbe57386233e8d",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
+    "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "README.md": "a8549f624c9b09d839d226b115ec1f0a99995b90325c762d7ef0a24d6070fd78",
+    "formalization/nodes.json": "79eb29a46eb5464c2ca3114e7636c611675eb35d0cad8f2b6f9d86b6abef597b",
+    "manuscript/README.txt": "657325df8e467dbafb52924026696b1db22d7a9e2bfbe1a01641a5e8da9da7b2",
+    "manuscript/check.py": "ec27997400e8dcce229a4ff563eb7396a038b9f887d58b081a5f9bba0e572824",
+    "manuscript/increments.py": "7418006dacdba9dd3ef9aaa06c1a7882b3bf98e7371b80b422d00a1e7d5b45f4",
+    "manuscript/note.tex": "1e14389c866a654fd60bc81e9d81fbd6089e20c1357e515f6ab0c760b99ec2ae",
+    "paper.json": "aa60ee80327e052526d5daf5f7cf08f26415069f5cfb19255885f922699065af",
+    "paper.pdf": "870ab922ae1d8acbb8c6dbbc25dc67fc14bfbe6633b7afc9a4fb619e01a4ccc3",
+    "source.archive": "cc9680b4eb55beeadbae09748cd7aecc56e31dc52f26377084853c168d318e2d"
+  },
+  "snapshot_identity": "164e5533b6c2848f6f8040635e63c5fa811e711c2ef66aa871a28351cb31911d"
+}
